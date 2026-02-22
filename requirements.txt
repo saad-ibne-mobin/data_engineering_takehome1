@@ -1,0 +1,5 @@
+pyspark
+pandas
+matplotlib
+pytest
+findspark
